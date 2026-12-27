@@ -1,0 +1,19 @@
+node_modules/
+dist/
+build/
+
+# Local data: never commit
+*.db
+*.db-shm
+*.db-wal
+*.db.pre-restore-*
+*.xlsx
+*.csv
+license_creds.json
+*.log
+
+# Secrets and local config
+.env
+.env.*
+.claude/
+.wrangler/
